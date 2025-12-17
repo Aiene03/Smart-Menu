@@ -1,0 +1,15 @@
+To start the application after you turn on your PC, you need to follow these two steps:
+
+1.  **Start the backend server:** Open a new terminal, navigate to the project's root directory (`C:\Users\Aiene\Desktop\h\Expo-app-\`), and run the following command:
+    ```bash
+    npm run server
+    ```
+    This will start the Express server that handles AI menu generation. Ensure that your `GITHUB_TOKEN` is correctly set in the `.env` file in the root directory for the server to function properly.
+
+2.  **Start the frontend Expo app:** Open *another* new terminal, navigate to the project's root directory (`C:\Users\Aiene\Desktop\h\Expo-app-\`), and run the following command:
+    ```bash
+    npm start
+    ```
+    This will launch the Expo development server, and you'll be able to open the app on an emulator, physical device, or web browser.
+
+Keep both terminals open as long as you are using the application.
